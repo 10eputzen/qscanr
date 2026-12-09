@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full bleed background for maskable -->
+  <rect width="512" height="512" fill="#0f172a"/>
+
+  <!-- Document body (shifted inward for maskable safe zone, ~10% padding each side = ~51px) -->
+  <rect x="156" y="118" width="186" height="240" rx="11" fill="#e2fefa" opacity="0.95"/>
+
+  <!-- Document fold corner -->
+  <polygon points="342,118 342,162 386,162" fill="#0f172a" opacity="0.25"/>
+  <polygon points="342,118 386,162 342,162" fill="#a7f3d0" opacity="0.6"/>
+
+  <!-- Document lines -->
+  <rect x="180" y="182" width="106" height="9" rx="4" fill="#0f172a" opacity="0.25"/>
+  <rect x="180" y="205" width="136" height="9" rx="4" fill="#0f172a" opacity="0.2"/>
+  <rect x="180" y="228" width="120" height="9" rx="4" fill="#0f172a" opacity="0.2"/>
+  <rect x="180" y="251" width="86" height="9" rx="4" fill="#0f172a" opacity="0.15"/>
+
+  <!-- Corner brackets -->
+  <!-- Top-left -->
+  <path d="M162 126 L162 158 M162 126 L194 126" stroke="#14b8a6" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Top-right -->
+  <path d="M336 126 L336 158 M336 126 L304 126" stroke="#14b8a6" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Bottom-left -->
+  <path d="M162 350 L162 318 M162 350 L194 350" stroke="#14b8a6" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Bottom-right -->
+  <path d="M336 350 L336 318 M336 350 L304 350" stroke="#14b8a6" stroke-width="12" stroke-linecap="round" fill="none"/>
+
+  <!-- Scan line -->
+  <rect x="156" y="248" width="186" height="5" rx="2.5" fill="#5eead4" opacity="0.9"/>
+  <rect x="156" y="246" width="186" height="9" rx="4" fill="#14b8a6" opacity="0.3"/>
+</svg>

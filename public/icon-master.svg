@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background circle -->
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+
+  <!-- Document body: white/light with slight teal tint -->
+  <rect x="136" y="100" width="210" height="270" rx="12" fill="#e2fefa" opacity="0.95"/>
+
+  <!-- Document fold corner -->
+  <polygon points="346,100 346,150 396,150" fill="#0f172a" opacity="0.25"/>
+  <polygon points="346,100 396,150 346,150" fill="#a7f3d0" opacity="0.6"/>
+
+  <!-- Document lines (content representation) -->
+  <rect x="164" y="170" width="120" height="10" rx="5" fill="#0f172a" opacity="0.25"/>
+  <rect x="164" y="196" width="154" height="10" rx="5" fill="#0f172a" opacity="0.2"/>
+  <rect x="164" y="222" width="138" height="10" rx="5" fill="#0f172a" opacity="0.2"/>
+  <rect x="164" y="248" width="96" height="10" rx="5" fill="#0f172a" opacity="0.15"/>
+
+  <!-- Viewfinder / scan overlay -->
+  <!-- Corner brackets (teal) -->
+  <!-- Top-left -->
+  <path d="M148 112 L148 148 M148 112 L184 112" stroke="#14b8a6" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Top-right (accounting for fold) -->
+  <path d="M340 112 L340 148 M340 112 L304 112" stroke="#14b8a6" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Bottom-left -->
+  <path d="M148 358 L148 322 M148 358 L184 358" stroke="#14b8a6" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Bottom-right -->
+  <path d="M340 358 L340 322 M340 358 L304 358" stroke="#14b8a6" stroke-width="14" stroke-linecap="round" fill="none"/>
+
+  <!-- Scan line (horizontal glowing line) -->
+  <rect x="136" y="276" width="210" height="6" rx="3" fill="#5eead4" opacity="0.9"/>
+  <rect x="136" y="274" width="210" height="10" rx="5" fill="#14b8a6" opacity="0.3"/>
+</svg>

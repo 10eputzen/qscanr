@@ -1,0 +1,55 @@
+{
+  "name": "qscanr",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "prestart": "mkdir -p public/opencv && cp node_modules/@techstark/opencv-js/dist/opencv.js public/opencv/opencv.js",
+    "start": "ng serve",
+    "prebuild": "mkdir -p public/opencv && cp node_modules/@techstark/opencv-js/dist/opencv.js public/opencv/opencv.js",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit && tsc -p tsconfig.worker.json --noEmit",
+    "verify": "npm run typecheck && npm run build"
+  },
+  "private": true,
+  "packageManager": "npm@10.9.4",
+  "prettier": {
+    "printWidth": 100,
+    "singleQuote": true,
+    "overrides": [
+      {
+        "files": "*.html",
+        "options": {
+          "parser": "angular"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "@angular/cdk": "^22.3.2",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/router": "^22.3.2",
+    "@techstark/opencv-js": "^5.0.0-release.1",
+    "pdf-lib": "^1.17.1",
+    "rxjs": "~7.8.0",
+    "scanic": "^1.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "^22.3.1",
+    "@angular/compiler-cli": "^22.3.2",
+    "@tailwindcss/postcss": "^4.2.1",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^4.2.1",
+    "typescript": "~6.0.3"
+  },
+  "license": "MIT"
+}
