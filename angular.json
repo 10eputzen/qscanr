@@ -60,6 +60,11 @@
           },
           "configurations": {
             "production": {
+              "optimization": {
+                "styles": { "inlineCritical": false },
+                "scripts": true,
+                "fonts": true
+              },
               "budgets": [
                 {
                   "type": "initial",
