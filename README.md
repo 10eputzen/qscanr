@@ -2,7 +2,7 @@
 
 qscanr (QuickScanR) is a document scanner that runs in the browser. Point the camera at a page, it finds the edges, straightens the page and exports a PDF or JPG. Nothing is uploaded: all processing happens on your device.
 
-**Try it:** https://qscanr.web.app (installable as an app on your phone)
+**Try it:** https://quickscanr.web.app (installable as an app on your phone)
 
 <p>
   <img src="screenshots/crop.png" alt="Corner detection and crop" width="240">
