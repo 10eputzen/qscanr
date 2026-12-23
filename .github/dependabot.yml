@@ -7,6 +7,10 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 5
+    groups:
+      # Angular packages pin each other to the exact same version, single updates fail npm ci.
+      angular:
+        patterns: ["@angular/*", "@angular-devkit/*"]
     ignore:
       # Angular 22 supports TypeScript >=6.0 <6.1
       - dependency-name: typescript
